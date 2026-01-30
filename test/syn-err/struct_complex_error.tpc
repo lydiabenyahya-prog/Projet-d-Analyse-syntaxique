@@ -1,0 +1,16 @@
+struct engine {
+    int power
+    char type;
+};
+
+struct aircraft {
+    int height;
+    struct engine motor;
+};
+
+int main() {
+    struct aircraft plane;
+    plane.height = 10
+    plane.motor.power = 200;
+    return plane;
+}

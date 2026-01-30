@@ -1,0 +1,5 @@
+char f() {
+    char c;
+    c = 'a';
+    return c;
+}

@@ -1,0 +1,10 @@
+int main() {
+    int x;
+    x = 3;
+
+    struct bad {
+        int y;
+    };
+
+    return x;
+}

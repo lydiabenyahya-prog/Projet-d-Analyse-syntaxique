@@ -1,0 +1,30 @@
+struct engine {
+    int power;
+    char type;
+};
+
+struct aircraft {
+    int height;
+    int width;
+    struct engine motor;
+};
+
+int compute_power(struct aircraft a) {
+    return a.motor.power;
+}
+
+int main() {
+    struct engine e;
+    struct aircraft plane;
+    int result;
+
+    e.power = 150;
+    e.type = 'J';
+
+    plane.height = 10;
+    plane.width = 30;
+    plane.motor = e;
+
+    result = compute_power(plane);
+    return result;
+}
